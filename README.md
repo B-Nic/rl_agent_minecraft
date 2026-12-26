@@ -1,9 +1,26 @@
-# ai player
+# rl_agent_minecraft
 
-## Setup
+A player-like Minecraft bot trained with reinforcement learning and neural networks.
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+## Status
+**Work in Progress (WIP)** — `v0.1.0` (Initial setup and base architecture)
 
-## License
+## Overview
+This project combines a Java mod (Fabric) with a Python-based reinforcement learning (RL) agent to train a bot capable of navigating complex environments, interacting with the world, and acting like a real player in Minecraft.
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+### Architecture (Planned)
+- `src/` — Fabric mod (Java) responsible for the game environment, observations, actions, and communication.
+- `agent/` — Python codebase responsible for the neural network and RL training loop.
+- `docs/` — Architecture documentation and experiment logs.
+
+## Prerequisites
+- **Minecraft:** 26.3 (Fabric)
+- **Java / Gradle:** As configured in the project
+- **Python:** 3.11+
+
+## Getting Started
+*(This section will be updated in `v0.1.0` once the Java ↔ Python bridge is implemented.)*
+
+```bash
+# Future usage example:
+# ./gradlew runClient
