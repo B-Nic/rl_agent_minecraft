@@ -1,4 +1,4 @@
-# python
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -8,7 +8,7 @@ env/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# ml / rl artifacts (pesos, checkpoints e logs de treino)
+# ML / RL artifacts (pesos, checkpoints e logs de treino)
 *.pt
 *.pth
 *.onnx
@@ -21,11 +21,13 @@ runs/
 wandb/
 tensorboard/
 
-# environment variables / secrets
+# Environment variables / secrets
 .env
 
-# Gradle / Fabric build & cache
+# Gradle / Fabric build, cache & runtime
 .gradle/
-**/build/
 **/.gradle/
 build/
+**/build/
+run/
+**/run/
