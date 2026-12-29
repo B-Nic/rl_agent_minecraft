@@ -6,6 +6,7 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.world.TickRateManager;
 import net.minecraft.world.clock.ServerClockManager;
 import net.minecraft.world.clock.WorldClock;
 import net.minecraft.world.clock.WorldClocks;
@@ -40,6 +41,9 @@ public class AiPlayer implements ModInitializer {
 		ServerClockManager clock = server.clockManager();
 		clock.setTotalTicks(overworldClock, 6000L);
 		clock.setPaused(overworldClock, true);
+		
+		TickRateManager worldTickRate = server.tickRateManager(); 
+		worldTickRate.setTickRate(1000);
 
 		WeatherData weather = server.getWeatherData();
 		weather.setRaining(false);
