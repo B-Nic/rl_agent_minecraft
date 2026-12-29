@@ -16,10 +16,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.AiPlayer"
+			"com.ai_player.AiPlayer"
 		],
 		"client": [
-			"com.example.client.AiPlayerClient"
+			"com.ai_player.client.AiPlayerClient"
 		]
 	},
 	"mixins": [
