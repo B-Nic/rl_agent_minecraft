@@ -1,4 +1,4 @@
-package com.example.client;
+package com.ai_player.client;
 
 import net.fabricmc.api.ClientModInitializer;
 
