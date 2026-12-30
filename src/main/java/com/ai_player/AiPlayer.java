@@ -2,19 +2,23 @@ package com.ai_player;
 
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
+import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.MinecraftServer;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.TickRateManager;
 import net.minecraft.world.clock.ServerClockManager;
 import net.minecraft.world.clock.WorldClock;
 import net.minecraft.world.clock.WorldClocks;
 import net.minecraft.world.level.gamerules.GameRules;
 import net.minecraft.world.level.saveddata.WeatherData;
+import net.minecraft.world.level.storage.LevelData;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import com.ai_player.world.TrainingArena;
 
 
 public class AiPlayer implements ModInitializer {
@@ -57,6 +61,11 @@ public class AiPlayer implements ModInitializer {
 		rules.set(GameRules.SPAWN_PHANTOMS, false, server);
 		rules.set(GameRules.SPAWN_PATROLS, false, server);
 		rules.set(GameRules.SPAWN_WANDERING_TRADERS, false, server);
+
+		BlockPos center = new BlockPos(0, -60, 0);
+		ServerLevel overworld = server.overworld();
+		overworld.setRespawnData(LevelData.RespawnData.of(overworld.dimension(), center, 0, 0));
+		TrainingArena.buildArena(overworld, center, 10);
 	}
 
 	public static Identifier id(String path) {
