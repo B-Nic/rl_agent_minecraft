@@ -16,19 +16,13 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.AiPlayer"
+			"com.ai_player.AiPlayer"
 		],
 		"client": [
-			"com.example.client.AiPlayerClient"
+			"com.ai_player.client.AiPlayerClient"
 		]
 	},
-	"mixins": [
-		"ai-player.mixins.json",
-		{
-			"config": "ai-player.client.mixins.json",
-			"environment": "client"
-		}
-	],
+	"mixins": [],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.3",
